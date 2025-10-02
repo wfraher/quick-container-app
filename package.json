@@ -1,0 +1,17 @@
+{
+  "name": "simple-container-app",
+  "version": "1.0.0",
+  "description": "A containerized single page application with interactive US map",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js"
+  },
+  "keywords": ["express", "leaflet", "map", "container"],
+  "author": "",
+  "license": "MIT",
+  "dependencies": {
+    "express": "^4.18.2"
+  }
+}
+
+
